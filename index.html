@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineStream - Watch Movies Online</title>
+<link rel="shortcut icon" href="/img/cinestreamlogo(1).png" type="image/x-icon">
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+
+        <div class="logo">CineStream</div>
+
+        <nav>
+    <a href="#">Home</a>
+    <a href="#action">Action</a>
+    <a href="#comedy">Comedy</a>
+    <a href="#horror">Horror</a>
+    <a href="#scifi">Sci-Fi</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <h1>
+            Unlimited Movies.<br>
+            Unlimited Entertainment.
+        </h1>
+
+        <p>
+            Welcome to CineStream, your destination for exciting movies,
+            action-packed adventures, hilarious comedy films,
+            terrifying horror stories and fascinating science fiction.
+            Discover something entertaining to watch today.
+        </p>
+
+        <button onclick="document.getElementById('action').scrollIntoView({behavior:'smooth'})">
+            Explore Movies
+        </button>
+
+    </section>
+
+
+    <!-- SEARCH BAR -->
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for a movie..."
+            aria-label="Search movies"
+            onkeyup="searchMovies()"
+        >
+
+        <p id="noResults" style="display:none;">
+            No movies found. Try another title.
+        </p>
+
+    </div>
+
+
+    <!-- ACTION MOVIES -->
+
+    <section class="movie-section" id="action">
+
+        <h2>Action Movies</h2>
+
+        <div class="movie-container">
+
+            <!-- MOVIE 1 -->
+
+            <div class="movie-card">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/vHnkkCVtM3A?si=DQYpjq34nMIn-FDd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>The Hard Target</h3>
+
+                    <p>
+                        A science-fiction action adventure featuring
+                        futuristic technology, powerful robots and
+                        spectacular visual effects.
+                    </p>
+
+                    <span class="category">ACTION</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 2 -->
+
+            <div class="movie-card">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/YXjVVSlwJpI?si=D87-ithVk6cuMqva" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>WolfsBane</h3>
+
+                    <p>
+                       Deep in a forgotten wilderness, two fearless fighters face a deadly threat hidden beyond the river. Jason Statham and Michael Jai White must survive a dangerous mission filled with brutal enemies, unexpected betrayals, and deadly encounters.
+
+                    </p>
+
+                    <span class="category">ACTION / ADVENTURE</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 3 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/FeHqPje7kfo?si=hGkiSFjl2PfEFYSy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>The Last Mission</h3>
+
+                    <p>
+                        An elite operative takes on a dangerous
+                        mission that could change everything.
+                    </p>
+
+                    <span class="category">ACTION</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMEDY MOVIES -->
+
+    <section class="movie-section" id="comedy">
+
+        <h2>Comedy Movies</h2>
+
+        <div class="movie-container">
+
+            <!-- MOVIE 1 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/cmy-CYTXGn4?si=n6aNttYD7rG_ZvfS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>Village Rats</h3>
+
+                    <p>
+                       Twin Greedy Brothers Form Alliance To Dupe Their Senior Brother That Is In Abroad But When He Came Back And Relegalized That Nothing Was Left Behind For Him..... Trouble Begins..
+                    </p>
+
+                    <span class="category">COMEDY</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 2 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/aLK7pF7CPFo?si=59ORATbsxec7NTdG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>A Sister’s Worst Enemy</h3>
+
+                    <p>
+                        Andy and Okotie are rascals constituting nuisance in the community. they hate their sister Julie, they have been a barrier to her success even as her dream is to get married which they frustrated. what could be their reason for this?
+                    </p>
+
+                    <span class="category">COMEDY</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 3 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/o_AUJMftGXo?si=hWxfgsBHQoBObP5A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div class="movie-info">
+
+                    <h3>Comedy Special</h3>
+
+                    <p>
+                        A man constantly finds their life disrupted by financial woes, marital disputes, and unwanted social obligations. While attempting to navigate these chaotic demands and pressure from an age-grade association, their schemes to improve their circumstances often lead to even more hilarious complications and misunderstandings within their community.
+                    </p>
+
+                    <span class="category">COMEDY</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HORROR MOVIES -->
+
+    <section class="movie-section" id="horror">
+
+        <h2>Horror Movies</h2>
+
+        <div class="movie-container">
+
+            <!-- MOVIE 1 -->
+
+            <div class="movie-card">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/XimvdthKNas?si=88DB_eg01fQX1AJL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div class="movie-info">
+
+                    <h3>The Wrong House</h3>
+
+                    <p>
+                       Two families searching for their dream home discover a mysterious, speechless girl during an isolated open house visit. But when they try to leave, they find themselves trapped in a terrifying mystery where dark secrets and unexplained forces turn their dream home into a nightmare.
+                    </p>
+
+                    <span class="category">HORROR</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 2 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/zXJEUr7YxDw?si=uydk2eIrBhoZ1o-k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>Nightmare</h3>
+
+                    <p>
+                        Strange events begin to unfold when a young
+                        woman experiences terrifying nightmares.
+                    </p>
+
+                    <span class="category">HORROR / THRILLER</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 3 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/YVek7SYCTMA?si=6fKgUZNZRDBzRtEx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>The Dark Room</h3>
+
+                    <p>
+                       When the battle rages so fiercely that you don't know what to do again, there is one thing you can do and that is creating an atmosphere to commune with your God.
+
+                    </p>
+
+                    <span class="category">HORROR</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCI-FI MOVIES -->
+
+    <section class="movie-section" id="scifi">
+
+        <h2>Sci-Fi Movies</h2>
+
+        <div class="movie-container">
+
+            <!-- MOVIE 1 -->
+
+            <div class="movie-card">
+
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/lKbQ8M9LglA?si=tSlb6HE-yhMf72dA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>The Destructor</h3>
+
+                    <p>
+                       When a computer program takes over America's computer systems it gains the potential to manipulate the weather. Now 2 robots fight to gain control of Echelon before its too late.
+                    </p>
+
+                    <span class="category">SCI-FI</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 2 -->
+
+            <div class="movie-card">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/WGJu4YLQE1s?si=CkMS5py9lKeV58gF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>Beyond Earth</h3>
+
+                    <p>
+                        A team of astronauts travels beyond the
+                        boundaries of known space to discover
+                        something extraordinary.
+                    </p>
+
+                    <span class="category">SCI-FI / ADVENTURE</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOVIE 3 -->
+
+            <div class="movie-card">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/88Zm8cyar_M?si=fL7SdQsqOJ3VXvrz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <div class="movie-info">
+
+                    <h3>The Last Signal</h3>
+
+                    <p>
+                        An unexpected transmission from deep space
+                        changes humanity's understanding of the universe.
+                    </p>
+
+                    <span class="category">SCI-FI</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <!-- ABOUT SECTION -->
+
+        <div class="footer-about" id="about">
+
+            <h2>Cine<span>Stream</span></h2>
+
+            <p>
+                Welcome to CineStream, your ultimate destination
+                for online entertainment. Discover and enjoy a
+                wide collection of action, comedy, horror and
+                science-fiction movies.
+
+                We bring entertainment closer to you,
+                anytime and anywhere.
+            </p>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+            <a href="#action">Action Movies</a>
+            <a href="#comedy">Comedy Movies</a>
+            <a href="#horror">Horror Movies</a>
+            <a href="#scifi">Sci-Fi Movies</a>
+
+        </div>
+
+
+        <!-- CONTACT SECTION -->
+
+        <div class="footer-contact" id="contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                Have questions, suggestions or feedback?
+                We'd love to hear from you.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:danielodeh73@gmail.com">
+                    danielodeh73@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                <a href="tel:+2348083430274">
+                    +234 808 343 0274
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT SECTION -->
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 CineStream. All Rights Reserved.
+        </p>
+
+        <p>Watch. Enjoy. Repeat.</p>
+
+    </div>
+
+</footer>
+
+
+    <!-- SEARCH FUNCTION -->
+
+    <script>
+
+        function searchMovies() {
+
+            let input = document
+                .getElementById("searchInput")
+                .value.toLowerCase();
+
+            let movies = document.querySelectorAll(".movie-card");
+
+            let sections = document.querySelectorAll(".movie-section");
+
+            let totalVisible = 0;
+
+            movies.forEach(function(movie) {
+
+                let title = movie
+                    .querySelector("h3")
+                    .textContent.toLowerCase();
+
+                if (title.includes(input)) {
+
+                    movie.style.display = "block";
+                    totalVisible++;
+
+                } else {
+
+                    movie.style.display = "none";
+
+                }
+
+            });
+
+
+            // Hide empty movie categories
+
+            sections.forEach(function(section) {
+
+                let visibleMovies = section.querySelectorAll(
+                    ".movie-card:not([style*='display: none'])"
+                );
+
+                section.style.display =
+                    visibleMovies.length > 0 ? "block" : "none";
+
+            });
+
+
+            // Display message when no movie is found
+
+            document.getElementById("noResults").style.display =
+                totalVisible === 0 ? "block" : "none";
+
+        }
+
+    </script>
+
+</body>
+</html>
+```
